@@ -39,16 +39,17 @@ This paper studies how such instruction mistakes affect navigation agents and tr
 
 
 
-R2RIE-CE Dataset
+R2RIE-CE(Room to Room Instruction Error in Continuous Environment) Dataset:
 
 To study this problem, the authors created a new dataset called R2RIE-CE. It is based on existing VLN datasets but includes instructions where errors are intentionally added.
 
 The dataset includes four common types of mistakes:
 
-Direction errors – wrong directions like left instead of right
-Object errors – mentioning the wrong object in the environment
-Room errors – referring to the wrong room
-Position errors – incorrect description of where to stop or move
+Direction errors – wrong directions like left instead of right;
+Object errors – mentioning the wrong object in the environment;
+Room errors – referring to the wrong room;
+Room & Object Error - Room & Object errors are cases in which both types of errors co-occur in a given instruction;
+All Error - All individual types of errors can occur in the same instruction due to inaccurate scene-memory and direction confusion. An all error exists if there is at least a direction error and a room & object error.
 
 Each instruction in the dataset also shows exactly which word contains the mistake, which helps researchers test error detection models.
 
@@ -60,6 +61,16 @@ The authors propose a model based on a **vision-language transformer**. This mod
 2. The visual environment seen by the agent
 
 The model compares the instruction with what the agent actually sees. If a word in the instruction does not match the environment, the model marks it as a possible error.
+
+Function learned for evaluation is :
+
+          The task of Instruction Error Detection aims to learn a function 
+                     dπ : I × O → {True, False}, [I->Set of instruction words, O->set of visual observations over a navigation episode]
+          that returns True if the instruction contains errors, False otherwise.
+          If the detection function dπ returns True, the task of Instruction Error Localization can also be performed. It aims to identify the positions       
+          of the error occurrences within the instruction.
+           the localization function can be defined as 
+                     lπ : I × O → P({0, 1, . . . , len(I) − 1}) [ len(I)->total number of words in the instruction I, and P(·)->the power set operator]
 
 This allows the system to both **detect if an instruction is wrong and identify the specific word that is incorrect.
 
