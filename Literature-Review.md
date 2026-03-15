@@ -26,55 +26,53 @@ This work introduces an important benchmark and simulation platform for research
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
- Mind the Error! – Detecting Instruction Mistakes in Vision-and-Language Navigation
+Mind the Error! – Detecting Mistakes in Navigation Instructions
 
 
+Overview
 
- Overview
+Vision-and-Language Navigation (VLN) is a task where an AI agent moves inside a 3D environment by following instructions written in natural language. For example, an instruction like *“Go out of the room, turn left, and stop near the sofa”* tells the agent how to move step by step.
 
-Vision-and-Language Navigation (VLN) is a task in embodied AI where an agent must navigate a 3D environment using natural language instructions. The agent combines visual observations of the environment with language understanding to decide actions such as moving forward, turning, or stopping.
+Most research in this area assumes that the instructions given to the agent are always correct. But in real life, people often make mistakes when giving directions. They might say the wrong direction, mention the wrong object, or describe the wrong room. Because of this, many navigation agents fail when the instruction contains an error.
 
-Most existing VLN systems assume that navigation instructions are always correct. However, in real-world situations people often make mistakes when giving directions. These mistakes can include incorrect directions, wrong object references, or incorrect room descriptions. Because of this, navigation agents can fail when instructions contain errors.
+This paper studies how such instruction mistakes affect navigation agents and tries to build a system that can detect these errors and find where they occur in the instruction.
 
-This paper investigates how instruction errors affect VLN agents and proposes methods to **detect and locate these errors within the instruction**.
 
----
 
 R2RIE-CE Dataset
 
-To study this problem, the authors introduce a new dataset called **R2RIE-CE**, which extends existing VLN datasets by intentionally inserting realistic instruction errors.
+To study this problem, the authors created a new dataset called R2RIE-CE. It is based on existing VLN datasets but includes instructions where errors are intentionally added.
 
-The dataset includes four main types of errors:
+The dataset includes four common types of mistakes:
 
-Direction errors – incorrect movement directions (left/right confusion)
-Object errors – referring to the wrong object 
-Room errors – mentioning the wrong room
-Position errors – incorrect spatial descriptions
+Direction errors – wrong directions like left instead of right
+Object errors – mentioning the wrong object in the environment
+Room errors – referring to the wrong room
+Position errors – incorrect description of where to stop or move
 
-Each instruction is annotated with the exact location of the error, allowing models to be evaluated on both detection and localization.
+Each instruction in the dataset also shows exactly which word contains the mistake, which helps researchers test error detection models.
 
----
+Proposed Method
 
- Proposed Method
+The authors propose a model based on a **vision-language transformer**. This model looks at two things at the same time:
 
-The paper proposes a **cross-modal transformer model** that jointly processes visual observations and language instructions. The model aligns instruction words with visual features from the environment. If a word does not match what the agent observes, it is likely to be an error.
+1. The navigation instruction
+2. The visual environment seen by the agent
 
-This approach allows the system to both **detect whether an instruction is incorrect and identify the specific word responsible for the error**.
+The model compares the instruction with what the agent actually sees. If a word in the instruction does not match the environment, the model marks it as a possible error.
 
----
+This allows the system to both **detect if an instruction is wrong and identify the specific word that is incorrect.
 
-Key Findings
 
-Experimental results show that instruction errors significantly impact navigation performance, causing up to a **25% drop in success rate**. The proposed model performs better than baseline approaches in detecting and locating instruction errors. Additionally, the system can even identify mistakes present in existing VLN datasets.
 
----
+Key Results
+
+The experiments show that instruction errors can seriously affect navigation performance. In some cases, the success rate of navigation drops by about 25% when instructions contain mistakes.
+
+The proposed model performs better than other methods in detecting and locating these errors. It can even find mistakes in some existing VLN datasets.
+
+
 
 Conclusion
 
-This work highlights the importance of handling imperfect human instructions in real-world navigation tasks. By introducing a new dataset and proposing a cross-modal error detection approach, the paper takes an important step toward building **more robust Vision-Language Navigation agents capable of recognizing and reasoning about incorrect instructions**.
-
-Keywords:Vision-Language Navigation, Embodied AI, Instruction Error Detection, Cross-Modal Transformers
-
-
-
-
+This paper shows that real-world navigation instructions are not always perfect, and AI agents should be able to recognize mistakes in them. By creating a new dataset and proposing an error detection model, this research helps move toward **more reliable and robust navigation agents that can handle incorrect human instructions.
