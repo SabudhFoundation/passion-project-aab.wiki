@@ -76,3 +76,98 @@ The proposed model performs better than other methods in detecting and locating 
 Conclusion
 
 This paper shows that real-world navigation instructions are not always perfect, and AI agents should be able to recognize mistakes in them. By creating a new dataset and proposing an error detection model, this research helps move toward **more reliable and robust navigation agents that can handle incorrect human instructions.
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Behavioral Analysis of Vision-and-Language Navigation Agents
+
+
+
+Overview
+
+Vision-and-Language Navigation (VLN) is a task in which an AI agent moves inside a 3D environment by following instructions written in natural language. For example, an instruction like *“Walk out of the room, turn right, and stop near the table”* requires the agent to understand the sentence and connect it with what it sees in the environment.
+
+Normally, VLN agents are evaluated using overall performance measures, such as whether the agent reaches the correct destination or how efficient its path is. However, these metrics do not clearly show **why the agent succeeds or fails**. They also do not explain which specific navigation skills the agent has learned.
+
+In this paper, the authors try to study the **behavior of navigation agents in a more detailed way**. Instead of only looking at the final result, they analyze how well the agent performs different small navigation skills mentioned in instructions.
+
+
+
+Main Idea of the Paper
+
+The main idea of this paper is to analyze VLN agents based on **individual navigation skills** rather than only looking at overall navigation success.
+
+The authors try to understand whether the agent actually knows how to perform actions mentioned in instructions, such as:
+
+*stopping when the instruction says stop
+ turning left or right
+ moving toward a specific object
+moving toward a specific room
+
+By studying these individual skills, the researchers can better understand the **strengths and weaknesses of the navigation models**.
+
+ Method Used in the Paper
+
+To study the behavior of agents, the authors use a method called **intervention-based analysis**.
+
+In this method, they slightly modify the original navigation instructions by adding small extra commands. These extra commands are designed to test a particular skill of the agent.
+
+For example, if the original instruction is:
+
+“Walk forward through the hallway.”
+
+The researchers might modify it by adding something like:
+
+“Walk toward the bathroom.”
+
+After this change, they observe how the agent behaves. If the agent actually moves toward the bathroom, it shows that the agent understands the instruction. If it ignores the instruction, it means the agent may not have learned that skill properly.
+
+
+
+Navigation Skills Tested
+
+The paper focuses on testing several important navigation skills.
+
+Stop Skill**
+This checks whether the agent stops when the instruction tells it to stop.
+
+Turn Skill**
+This tests whether the agent correctly turns left or right when instructed.
+
+Object-Seeking Skill**
+This measures whether the agent can move toward objects mentioned in the instruction, such as a table, chair, or sofa.
+
+Room-Seeking Skill**
+This tests whether the agent can move toward specific rooms, such as a kitchen, bedroom, or bathroom.
+
+These skills require the agent to understand both the **language instruction and the visual environment**.
+
+Dataset and Environment
+
+The experiments in the paper are performed using the **RxR dataset**, which is a large dataset designed for Vision-and-Language Navigation research.
+
+The navigation environments come from **Matterport3D**, which contains realistic indoor environments captured using panoramic images. These environments allow the agent to move inside houses and buildings in a simulated setting.
+
+Key Findings
+
+The results of the study show some interesting things about current VLN agents.
+
+First, agents are generally **good at simple actions** like stopping and turning.
+
+However, they **struggle with more complex tasks**, such as moving toward specific objects or rooms mentioned in the instruction.
+
+The study also shows that agents sometimes develop **biases during training**, such as preferring to move forward even when the instruction suggests another action.
+
+Overall, agents that perform well in navigation tasks usually perform better in these skill tests as well, but some skills are still much harder for them.
+
+ Conclusion
+
+This paper introduces a new way of analyzing Vision-and-Language Navigation agents by focusing on their individual navigation skills instead of only looking at overall performance.
+
+The results show that although current VLN agents can follow simple instructions, they still have difficulty understanding more complex instructions related to objects and rooms.
+
+This type of behavioral analysis can help researchers better understand how navigation models work and improve them in the future.
+
+
+
