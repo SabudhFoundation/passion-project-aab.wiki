@@ -198,8 +198,8 @@ System Architecture:
 
 NavGPT integrates multiple components to perform navigation:
 
-Large Language Model (LLM): Performs reasoning and predicts actions.
-Visual Foundation Models (VFMs): Convert visual observations into natural language descriptions.
+Large Language Model (LLM): Performs reasoning and predicts actions.<br>
+Visual Foundation Models (VFMs): Convert visual observations into natural language descriptions.<br>
 Prompt Manager: Organizes all information (instructions, observations, and history) into prompts for the LLM.
 Navigation History Buffer: Stores previous observations, reasoning steps, and actions to help track progress during navigation.
 
