@@ -61,6 +61,8 @@
 <p>NavGPT-2 focuses on improving <strong>navigation reasoning capabilities</strong>.</p>
 <p>It trains models to generate <strong>structured reasoning traces</strong> before choosing navigation actions.</p>
 <p>These approaches represent a shift from traditional navigation models to <strong>LLM-driven reasoning systems</strong>.</p>
+<h3>Matterport-3d</h3>
+<p>The Matterport3D dataset provides the foundational scale for this research, offering 10,800 panoramic RGB-D views across 90 building-scale environments, complete with precise 3D reconstructions and semantic segmentations. Building on these spatial models, the VLMaps (Visual Language Maps) framework introduces a way to fuse pretrained visual-language features directly into 3D maps</p>
 <hr>
 <h1>6. Techniques and Tools from Literature</h1>
 <p>The following techniques are commonly used in VLN research:</p>
@@ -162,6 +164,7 @@ NavGPT-2 | Improved reasoning capability | More reliable navigation decisions | 
 <li>NavGPT-2: Unleashing Navigational Reasoning Capability for VLN</li>
 <li>Anderson et al., Room-to-Room Dataset</li>
 <li>Habitat AI Simulator</li>
+<li>Matterport3d: Learning from rgb-d data in indoor environments</li>
 </ol>
 <!-- notionvc: 34bd937a-52a4-4f11-b645-5cdade59157c --><!--EndFragment-->
 </body>
