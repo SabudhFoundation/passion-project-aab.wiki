@@ -129,15 +129,10 @@ Based on the technical comparisons provided in the paper, here are the primary a
 #### 4. **$360^{\circ}$ Panoramic RGB-D**
 * **Full Field of View:** Matterport3D provides **aligned color and depth panoramas** for every single viewpoint. This is a major advantage for tasks like region classification and loop closure detection, where seeing the "whole room" at once provides critical context that single-view images lack.
 
-#### 5. **Rich Semantic Annotations**
-* **Multi-Layer Labeling:** It includes 2D and 3D semantic segmentations, instance-level object labels, and **region-type labels** (e.g., "kitchen," "bedroom").
-* **Canonical Taxonomy:** It uses a cleaned set of **40 canonical object categories** mapped to WordNet, making it more robust for machine learning than datasets with thousands of unorganized raw text labels.
 
-#### 6. **Viewpoint Density**
+#### 5. **Viewpoint Density**
 * **Multiple Perspectives:** Due to the dense sampling of viewpoints (avg. 2.25m apart), each surface patch in a building is seen from an average of **11 different camera views**. This is invaluable for learning "view-invariant" features and robust keypoint matching.
 
-#### 7. **Superior "Ground Truth" for Surface Normals**
-* **Clean Training Data:** Because the depth maps are captured through a sophisticated continuous-spin process rather than a single-shot noisy IR sensor (like NYUv2), the **surface normals** derived from Matterport3D are much cleaner. This allows models trained on this data to capture fine architectural details that other models miss.
 
 
 
