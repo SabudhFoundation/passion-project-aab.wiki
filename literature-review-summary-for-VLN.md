@@ -98,6 +98,24 @@ NavGPT | LLM-based reasoning | Good instruction understanding | Weak spatial awa
 MapGPT | Map-guided navigation | Better path planning | Map building complexity
 NavGPT-2 | Improved reasoning capability | More reliable navigation decisions | Higher model complexity
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Feature | Matterport3D | Stanford 2D-3D-S | ScanNet | SUN3D | NYUv2
+-- | -- | -- | -- | -- | --
+Environment Type | Private Homes (Mostly) | Office Buildings | Diverse Indoor Rooms | Large Scale Video | Single Rooms
+Total Scenes | 90 Buildings (2,056 rooms) | 3 Buildings (270 rooms) | 707 Distinct Rooms | 415 Sequences | 464 Rooms
+Total Images | 194,400 RGB-D | ~70,000 (RGB only*) | 2.5 Million | Variable (Video) | 1,449
+Panoramas | 10,800 ($360^{\circ}$) | None | None | None | None
+Floor Space ($m^2$) | 46,561 | 6,020 | 34,453 | N/A | N/A
+Object Categories | 40 Canonical | 13 | 20 | N/A | 40
+Camera Setup | Stationary (Tripod) | Stationary (Tripod) | Handheld | Handheld | Handheld
+Data Quality | High-Res HDR / No Blur | RGB only (Synthesized Depth) | Lower-Res / Motion Blur | Motion Blur / Noisy | Noisy Depth
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 
 <p>This comparison highlights how navigation systems are evolving from <strong>basic reasoning to structured reasoning systems</strong>.</p>
 <hr>
