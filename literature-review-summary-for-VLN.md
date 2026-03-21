@@ -112,7 +112,7 @@ Data Quality | High-Res HDR / No Blur | RGB only (Synthesized Depth) | Lower-Res
 
 Based on the technical comparisons provided in the paper, here are the primary advantages of **Matterport3D** over traditional datasets (such as NYUv2, ScanNet, SUN3D, and Stanford 2D-3D-S) formatted for your GitHub wiki:
 
-### 🚀 Key Advantages of Matterport3D
+###  Key Advantages of Matterport3D
 
 #### 1. **Unprecedented Scale and Diversity**
 * **Building-Scale vs. Room-Scale:** While datasets like NYUv2 and ScanNet focus on individual rooms or small sequences, Matterport3D captures **90 entire buildings** (averaging 2.6 floors per building).
