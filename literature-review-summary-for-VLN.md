@@ -87,6 +87,7 @@
 <li><strong>Room-to-Room (R2R)</strong> – publicly downloadable</li>
 <li><strong>RxR dataset</strong> – publicly available</li>
 <li><strong>REVERIE dataset</strong> – downloadable benchmark dataset</li>
+<li><strong>Matterport-3D dataset</strong></li>
 </ul>
 <hr>
 <h1>7. Comparative Analysis</h1>
