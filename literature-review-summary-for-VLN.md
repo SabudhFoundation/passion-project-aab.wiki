@@ -67,7 +67,11 @@
 <p>
 The Room-to-Room (R2R) dataset is a foundational benchmark in Vision-Language Navigation, built on top of the Matterport3D dataset. It provides realistic indoor environments along with human-annotated natural language instructions that guide an agent from one location to another. The task requires the agent to interpret instructions, align them with visual observations, and make sequential navigation decisions. By introducing the problem of grounding language in visual perception, R2R established a standard framework for evaluating navigation models. It remains widely used in modern research, including LLM-based approaches like NavGPT and MapGPT, making it a critical dataset for studying navigation reasoning and spatial understanding.
 </p>
-<hr>
+<h3>VLMaps (Visual Language Maps)<h3>
+<p>
+VLMaps (Visual Language Maps) is a framework that integrates vision-language models with 3D spatial representations to enhance navigation in complex environments. Built on datasets like Matterport3D, it embeds semantic and visual features directly into a 3D map, allowing agents to associate locations with meaningful language concepts. This enables the system to understand and execute instructions such as “go near the sofa” or “find the kitchen” by combining spatial awareness with language understanding. Unlike traditional approaches that rely only on raw visual inputs, VLMaps provides rich contextual information, improving object-level reasoning and long-range navigation. It serves as an important bridge between classical mapping techniques and modern LLM-based navigation systems like MapGPT, where both spatial structure and language reasoning are jointly utilized.
+</p>
+<hr> 
 <h1>6. Techniques and Tools from Literature</h1>
 <p>The following techniques are commonly used in VLN research:</p>
 <h3>Techniques</h3>
