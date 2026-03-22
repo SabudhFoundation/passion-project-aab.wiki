@@ -116,28 +116,35 @@ Data Quality | High-Res HDR / No Blur | RGB only (Synthesized Depth) | Lower-Res
 
 Based on the technical comparisons provided in the paper, here are the primary advantages of **Matterport3D** over traditional datasets (such as NYUv2, ScanNet, SUN3D, and Stanford 2D-3D-S) formatted for your GitHub wiki:
 
-###  Key Advantages of Matterport3D
+<h3>Key Advantages of Matterport3D</h3>
 
-#### 1. **Unprecedented Scale and Diversity**
-* **Building-Scale vs. Room-Scale:** While datasets like NYUv2 and ScanNet focus on individual rooms or small sequences, Matterport3D captures **90 entire buildings** (averaging 2.6 floors per building).
-* **Massive Data Volume:** It contains **194,400 RGB-D images** and **10,800 panoramas**, covering a total of **46,561 $m^2$** of floor space—significantly larger than the 6,020 $m^2$ in Stanford 2D-3D-S.
+<h4>1. <strong>Unprecedented Scale and Diversity</strong></h4>
+<ul>
+  <li><strong>Building-Scale vs. Room-Scale:</strong> While datasets like NYUv2 and ScanNet focus on individual rooms or small sequences, Matterport3D captures <strong>90 entire buildings</strong> (averaging 2.6 floors per building).</li>
+  <li><strong>Massive Data Volume:</strong> It contains <strong>194,400 RGB-D images</strong> and <strong>10,800 panoramas</strong>, covering a total of <strong>46,561 m<sup>2</sup></strong> of floor space—significantly larger than the 6,020 m<sup>2</sup> in Stanford 2D-3D-S.</li>
+</ul>
 
-#### 2. **High-Fidelity Data Quality (Blur-Free)**
-* **Stationary Capture:** Unlike ScanNet or SUN3D, which use handheld cameras prone to motion blur and rolling shutter artifacts, Matterport3D was captured using a **tripod-mounted rig**. This ensures crisp, HDR (High Dynamic Range) images.
-* **Professional Hardware:** The use of Matterport Pro cameras provides much higher resolution and more reliable depth data than the consumer-grade Kinect sensors used in older "traditional" datasets.
+<h4>2. <strong>High-Fidelity Data Quality (Blur-Free)</strong></h4>
+<ul>
+  <li><strong>Stationary Capture:</strong> Unlike ScanNet or SUN3D, which use handheld cameras prone to motion blur and rolling shutter artifacts, Matterport3D was captured using a <strong>tripod-mounted rig</strong>. This ensures crisp, HDR (High Dynamic Range) images.</li>
+  <li><strong>Professional Hardware:</strong> The use of Matterport Pro cameras provides much higher resolution and more reliable depth data than the consumer-grade Kinect sensors used in older "traditional" datasets.</li>
+</ul>
 
-#### 3. **Precise Global Alignment**
-* **Geometric Consistency:** The dataset features a global registration error of **approx. 1cm or less**. This precision allows for highly accurate 3D reconstructions where walls and floors align perfectly across multiple rooms and levels.
-* **Global Poses:** Every image is localized within a single coordinate system for the entire building, enabling long-range navigation and global path planning research.
+<h4>3. <strong>Precise Global Alignment</strong></h4>
+<ul>
+  <li><strong>Geometric Consistency:</strong> The dataset features a global registration error of <strong>approx. 1cm or less</strong>. This precision allows for highly accurate 3D reconstructions where walls and floors align perfectly across multiple rooms and levels.</li>
+  <li><strong>Global Poses:</strong> Every image is localized within a single coordinate system for the entire building, enabling long-range navigation and global path planning research.</li>
+</ul>
 
-#### 4. **$360^{\circ}$ Panoramic RGB-D**
-* **Full Field of View:** Matterport3D provides **aligned color and depth panoramas** for every single viewpoint. This is a major advantage for tasks like region classification and loop closure detection, where seeing the "whole room" at once provides critical context that single-view images lack.
+<h4>4. <strong>360&deg; Panoramic RGB-D</strong></h4>
+<ul>
+  <li><strong>Full Field of View:</strong> Matterport3D provides <strong>aligned color and depth panoramas</strong> for every single viewpoint. This is a major advantage for tasks like region classification and loop closure detection, where seeing the "whole room" at once provides critical context that single-view images lack.</li>
+</ul>
 
-
-#### 5. **Viewpoint Density**
-* **Multiple Perspectives:** Due to the dense sampling of viewpoints (avg. 2.25m apart), each surface patch in a building is seen from an average of **11 different camera views**. This is invaluable for learning "view-invariant" features and robust keypoint matching.
-
-
+<h4>5. <strong>Viewpoint Density</strong></h4>
+<ul>
+  <li><strong>Multiple Perspectives:</strong> Due to the dense sampling of viewpoints (avg. 2.25m apart), each surface patch in a building is seen from an average of <strong>11 different camera views</strong>. This is invaluable for learning "view-invariant" features and robust keypoint matching.</li>
+</ul>
 
 
 <hr>
