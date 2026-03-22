@@ -149,7 +149,7 @@ Based on the technical comparisons provided in the paper, here are the primary a
 <ul>
   <li><strong>Multiple Perspectives:</strong> Due to the dense sampling of viewpoints (avg. 2.25m apart), each surface patch in a building is seen from an average of <strong>11 different camera views</strong>. This is invaluable for learning "view-invariant" features and robust keypoint matching.</li>
 </ul>
-
+<p>Comparison of VLMaps with Existing Vision-Language Navigation Approaches</p>
 <table border="1" cellpadding="6">
   <tr>
     <th>Model</th>
