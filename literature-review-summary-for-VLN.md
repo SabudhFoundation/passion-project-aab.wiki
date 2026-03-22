@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><h1>1. Title</h1>
 <p><strong>Project Name:</strong> Vision-Language Navigation using Large Language Models</p>
-<p><strong>Organization:</strong> Sabduh Foundation</p>
+<p><strong>Organization:</strong> Sabudh Foundation</p>
 <p><strong>Team Members:</strong></p>
 <ul>
 <li>Amit Kumar Giri</li>
