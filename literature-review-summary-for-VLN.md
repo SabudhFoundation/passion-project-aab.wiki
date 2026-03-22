@@ -177,7 +177,9 @@ Based on the technical comparisons provided in the paper, here are the primary a
     <td>High complexity</td>
   </tr>
 </table>
-
+<p>
+VLMaps (Visual Language Maps) demonstrates significant improvements over earlier vision-language navigation approaches such as CLIP-based methods, CoW (CLIP on Wheels), and LM-Nav. Unlike these methods, which primarily match visual observations with language descriptions, VLMaps integrates visual-language features directly into a 3D spatial map, enabling stronger spatial grounding. This allows the system to understand complex instructions involving spatial relationships, such as “move between the sofa and the TV,” which traditional methods struggle to interpret. Experimental results show that VLMaps achieves higher success rates in multi-object and long-horizon navigation tasks, outperforming competing approaches due to its ability to reduce false positives and maintain consistent semantic understanding across the environment. :contentReference[oaicite:0]{index=0} Furthermore, VLMaps enables open-vocabulary navigation without requiring additional training data, making it more flexible and generalizable compared to earlier models. However, compared to newer LLM-based systems like MapGPT, VLMaps lacks advanced reasoning capabilities and relies more on spatial representation than decision-making intelligence, highlighting a shift toward combining mapping with reasoning in modern VLN systems.
+</p>
 <hr>
 <h1>8. Methodology</h1>
 <p>The methodology for this literature review includes:</p>
