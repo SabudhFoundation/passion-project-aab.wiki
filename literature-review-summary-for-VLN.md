@@ -246,6 +246,7 @@ VLMaps (Visual Language Maps) demonstrates significant improvements over earlier
 <li>Anderson et al., Room-to-Room Dataset</li>
 <li>Habitat AI Simulator</li>
 <li>Matterport3d: Learning from rgb-d data in indoor environments</li>
+<li>Visual Language Maps for Robot Navigation</li>
 </ol>
 <!-- notionvc: 34bd937a-52a4-4f11-b645-5cdade59157c --><!--EndFragment-->
 </body>
