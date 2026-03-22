@@ -150,6 +150,33 @@ Based on the technical comparisons provided in the paper, here are the primary a
   <li><strong>Multiple Perspectives:</strong> Due to the dense sampling of viewpoints (avg. 2.25m apart), each surface patch in a building is seen from an average of <strong>11 different camera views</strong>. This is invaluable for learning "view-invariant" features and robust keypoint matching.</li>
 </ul>
 
+<table border="1" cellpadding="6">
+  <tr>
+    <th>Model</th>
+    <th>Key Feature</th>
+    <th>Limitation</th>
+  </tr>
+  <tr>
+    <td>CLIP-based / CoW</td>
+    <td>Object-language matching</td>
+    <td>No spatial understanding</td>
+  </tr>
+  <tr>
+    <td>LM-Nav</td>
+    <td>Language-guided navigation</td>
+    <td>Weak map integration</td>
+  </tr>
+  <tr>
+    <td>VLMaps</td>
+    <td>3D spatial + language fusion</td>
+    <td>Limited reasoning capability</td>
+  </tr>
+  <tr>
+    <td>MapGPT</td>
+    <td>Map + LLM reasoning</td>
+    <td>High complexity</td>
+  </tr>
+</table>
 
 <hr>
 <h1>8. Methodology</h1>
