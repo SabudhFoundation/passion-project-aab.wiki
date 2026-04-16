@@ -206,3 +206,8 @@ Factor graph combines all these into one consistent solution
 | Applications | AR/VR, mobile robots | Autonomous driving, drones | Self-driving cars, advanced robotics |
 | Complexity | Medium | High | Very High |
 | Power Consumption | Low | Medium to High | High |
+
+
+# Refrences
+## Mathswork
+* [What Is SLAM (Simultaneous Localization and Mapping)?](https://www.mathworks.com/discovery/slam.html)
