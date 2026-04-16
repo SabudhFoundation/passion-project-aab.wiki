@@ -225,7 +225,6 @@ autonomous systems. By combining SLAM, localization, and the Nav2 stack, it enab
 reliably in complex environments while maintaining scalability and reusability.
 </p>
 
-<p><em>Source: Implementing an Autonomous Navigation Stack in ROS2</em> :contentReference[oaicite:0]{index=0}</p>
 
 <h2>5.Performance Considerations in ROS 2</h2>
 
@@ -326,23 +325,30 @@ The content in this wiki is based on the following research papers:
 <ul>
     <li>
         <strong>The Evolution of Robot Operating Systems: A Review of ROS 2</strong><br>
-        Available at: 
         <a href="https://www.researchgate.net/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2" target="_blank">
             View on ResearchGate
         </a>
     </li>
     <li>
         <strong>Exploring the Performance of ROS2</strong><br>
-        Published in: ACM International Conference on Embedded Software (EMSOFT 2016)<br>
-        DOI Link: 
+        Published in: ACM EMSOFT 2016<br>
         <a href="https://dl.acm.org/doi/10.1145/2968478.2968502" target="_blank">
-            https://dl.acm.org/doi/10.1145/2968478.2968502
+            Link to research paper
+        </a>
+    </li>
+
+    <br>
+
+    <li>
+        <strong>Implementing an Autonomous Navigation Stack in ROS2: Simulation on the Bumperbot Platform</strong><br>
+        Published in: IFAC PapersOnLine (2025)<br>
+        <a href="https://www.sciencedirect.com/science/article/pii/S2405896325030836" target="_blank">
+            Link to research paper
         </a>
     </li>
 </ul>
 
 <p>
-The first paper provides a conceptual overview of ROS 2, while the second paper focuses on 
-performance evaluation, including latency, throughput, DDS overhead, and real-time behavior 
-of ROS 2 systems.
+These references cover both the theoretical foundations and practical implementation aspects 
+of ROS 2, including architecture, performance, and real-world navigation systems.
 </p>
