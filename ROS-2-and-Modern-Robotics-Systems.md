@@ -255,11 +255,8 @@ The content in this wiki is based on the following research papers:
         Available at: 
         <a href="https://www.researchgate.net/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2" target="_blank">
             View on ResearchGate
-        </a><br>
+        </a>
     </li>
-
-    <br>
-
     <li>
         <strong>Exploring the Performance of ROS2</strong><br>
         Published in: ACM International Conference on Embedded Software (EMSOFT 2016)<br>
