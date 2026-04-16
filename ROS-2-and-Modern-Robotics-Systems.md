@@ -153,6 +153,58 @@ While DDS provides powerful features like QoS and real-time communication,
 it also introduces additional overhead due to data serialization and middleware processing.
 </p>
 
+<h2>Performance Considerations in ROS 2</h2>
+
+<p>
+While ROS 2 introduces significant improvements in scalability, reliability, and real-time 
+capabilities, its performance depends on several factors. Understanding these aspects is 
+important when building efficient robotic systems.
+</p>
+
+<ul>
+    <li>
+        <strong>DDS Overhead:</strong> ROS 2 relies on DDS for communication, which requires 
+        data to be converted between ROS 2 and DDS layers. This additional processing can 
+        introduce latency, especially in high-frequency systems.
+    </li>
+
+    <li>
+        <strong>Impact of Data Size:</strong> Performance varies with message size. Smaller 
+        messages generally have predictable latency, while larger messages may cause delays 
+        due to packet fragmentation and increased processing.
+    </li>
+
+    <li>
+        <strong>Quality of Service (QoS):</strong> QoS settings such as reliability, durability, 
+        and history directly affect performance. Higher reliability improves data delivery but 
+        may increase latency and resource usage.
+    </li>
+
+    <li>
+        <strong>DDS Implementation:</strong> Different DDS vendors (such as Fast DDS, OpenSplice, 
+        and Connext) can show different performance characteristics in terms of latency, throughput, 
+        and resource consumption.
+    </li>
+
+    <li>
+        <strong>System Resources:</strong> ROS 2 may consume more CPU, memory, and threads compared 
+        to ROS 1 due to its middleware abstraction and advanced features.
+    </li>
+
+    <li>
+        <strong>Network Conditions:</strong> In distributed systems, performance is influenced by 
+        network bandwidth and latency, especially when handling large data streams such as images 
+        or point clouds.
+    </li>
+</ul>
+
+<p>
+In summary, ROS 2 offers improved capabilities but introduces trade-offs between performance, 
+reliability, and flexibility. Proper configuration of DDS and QoS settings is essential to 
+achieve optimal system performance.
+</p>
+
+
 <h2>4.Challenges of ROS 2</h2>
 
 <p>
