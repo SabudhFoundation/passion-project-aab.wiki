@@ -336,9 +336,7 @@ The content in this wiki is based on the following research papers:
             Link to research paper
         </a>
     </li>
-
     <br>
-
     <li>
         <strong>Implementing an Autonomous Navigation Stack in ROS2: Simulation on the Bumperbot Platform</strong><br>
         Published in: IFAC PapersOnLine (2025)<br>
