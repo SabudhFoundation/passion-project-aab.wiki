@@ -107,7 +107,49 @@ In short, ROS 1 is great for learning and research, while ROS 2 is built for rea
 applications where reliability, scalability, and performance actually matter.
 </p>
 
-<h2>3.Challenges of ROS 2</h2>
+<h2>3.DDS in ROS 2</h2>
+
+<p>
+One of the most important changes in ROS 2 is the use of 
+<strong>Data Distribution Service (DDS)</strong> as its communication middleware.
+DDS replaces the centralized communication model used in ROS 1 and enables 
+direct communication between nodes.
+</p>
+
+<p>
+Key points about DDS:
+</p>
+
+<ul>
+    <li>
+        <strong>Decentralized Communication:</strong> There is no central master node. 
+        Nodes can discover and communicate with each other directly.
+    </li>
+    <li>
+        <strong>Quality of Service (QoS):</strong> Developers can control how data is 
+        delivered (reliable, best-effort, low-latency, etc.), depending on the application.
+    </li>
+    <li>
+        <strong>Real-Time Support:</strong> DDS is designed for real-time systems, making 
+        it suitable for applications where timing is critical.
+    </li>
+    <li>
+        <strong>Scalability:</strong> Works efficiently in systems with multiple robots 
+        or distributed components.
+    </li>
+    <li>
+        <strong>Fault Tolerance:</strong> Since there is no central node, failure of one 
+        component does not stop the entire system.
+    </li>
+</ul>
+
+<p>
+In simple terms, DDS is what makes ROS 2 more reliable, flexible, and suitable 
+for real-world applications compared to ROS 1.
+</p>
+
+
+<h2>4.Challenges of ROS 2</h2>
 
 <p>
 While ROS 2 brings many improvements over ROS 1, it also introduces some challenges 
