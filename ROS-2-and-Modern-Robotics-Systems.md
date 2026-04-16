@@ -106,3 +106,38 @@ for real-world and large-scale robotic systems.
 In short, ROS 1 is great for learning and research, while ROS 2 is built for real-world 
 applications where reliability, scalability, and performance actually matter.
 </p>
+
+<h2>3.Challenges of ROS 2</h2>
+
+<p>
+While ROS 2 brings many improvements over ROS 1, it also introduces some challenges 
+that developers should be aware of:
+</p>
+
+<ul>
+    <li>
+        <strong>Steeper Learning Curve:</strong> Concepts like DDS, QoS, and node lifecycle 
+        management can be difficult for beginners to understand initially.
+    </li>
+    <li>
+        <strong>Higher Complexity:</strong> Compared to ROS 1, setup and configuration 
+        can feel more complicated, especially for small projects.
+    </li>
+    <li>
+        <strong>Performance Overhead:</strong> DDS and security layers can increase 
+        computational load, which may affect performance on low-power devices.
+    </li>
+    <li>
+        <strong>Migration Issues:</strong> ROS 1 code is not directly compatible, 
+        so existing projects often require significant changes.
+    </li>
+    <li>
+        <strong>Debugging Difficulty:</strong> Tools and debugging workflows are still 
+        evolving and can be harder to use compared to ROS 1.
+    </li>
+</ul>
+
+<p>
+Despite these challenges, ROS 2 is actively evolving and is considered the future 
+of robotics middleware.
+</p>
