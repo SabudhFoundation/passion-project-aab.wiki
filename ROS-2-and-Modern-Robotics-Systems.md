@@ -148,6 +148,10 @@ In simple terms, DDS is what makes ROS 2 more reliable, flexible, and suitable
 for real-world applications compared to ROS 1.
 </p>
 
+<p>
+While DDS provides powerful features like QoS and real-time communication, 
+it also introduces additional overhead due to data serialization and middleware processing.
+</p>
 
 <h2>4.Challenges of ROS 2</h2>
 
