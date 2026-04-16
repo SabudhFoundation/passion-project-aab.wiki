@@ -208,6 +208,8 @@ Factor graph combines all these into one consistent solution
 | Power Consumption | Low | Medium to High | High |
 
 
-# Refrences
-## What Is SLAM (Simultaneous Localization and Mapping)?
-* [Mathswork](https://www.mathworks.com/discovery/slam.html)
+# References
+###  What Is SLAM (Simultaneous Localization and Mapping)?
+**[Mathswork](https://www.mathworks.com/discovery/slam.html)**
+### The Simultaneous Localization and Mapping (SLAM)-An Overview
+**[Research Gate](https://www.researchgate.net/publication/359698805_The_Simultaneous_Localization_and_Mapping_SLAM-An_Overview)**
