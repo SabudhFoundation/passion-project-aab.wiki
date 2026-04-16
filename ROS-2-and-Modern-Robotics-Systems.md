@@ -225,8 +225,84 @@ autonomous systems. By combining SLAM, localization, and the Nav2 stack, it enab
 reliably in complex environments while maintaining scalability and reusability.
 </p>
 
+<h2>5.Obstacle Avoidance and Planning in ROS 2</h2>
 
-<h2>5.Performance Considerations in ROS 2</h2>
+<p>
+Planning and obstacle avoidance are central to autonomous navigation in ROS 2. Once a robot 
+knows its position and has a map of the environment, it must decide how to move from its 
+current location to a target goal while avoiding obstacles. This is handled by the Nav2 stack, 
+which separates planning into global and local components.
+</p>
+
+<p>
+The global planner is responsible for generating a complete path from the robot’s current 
+position to the goal. It uses the global costmap, which represents the environment at a 
+larger scale, including static obstacles such as walls. Algorithms like A* or Dijkstra are 
+commonly used here to compute an optimal path.
+</p>
+
+<p>
+However, real-world environments are rarely static. This is where the local planner becomes 
+important. The local planner continuously adjusts the robot’s movement based on real-time 
+sensor data, allowing it to avoid dynamic obstacles such as people or moving objects. 
+Instead of strictly following the global path, it makes small corrections to ensure safe 
+navigation.
+</p>
+
+<p>
+In ROS 2, both planners work together. The global planner provides a general direction, 
+while the local planner ensures that the robot can safely follow that path in a changing 
+environment. This combination allows the system to balance efficiency and safety.
+</p>
+
+<p>
+Different algorithms can be used for local planning, depending on the application:
+</p>
+
+<ul>
+    <li>
+        <strong>DWA (Dynamic Window Approach):</strong> Evaluates possible velocities and 
+        selects the safest trajectory in real time. It is fast and widely used.
+    </li>
+    <li>
+        <strong>TEB (Timed Elastic Band):</strong> Optimizes the trajectory over time to 
+        produce smoother paths, especially useful in cluttered environments.
+    </li>
+    <li>
+        <strong>MPPI:</strong> A more advanced method that uses predictive sampling for 
+        better performance in complex or dynamic scenarios.
+    </li>
+</ul>
+
+<p>
+Another important concept in ROS 2 navigation is the use of costmaps. These are grid-based 
+representations of the environment where each cell has a cost associated with it. Obstacles 
+have high cost, while free space has low cost. Both global and local planners rely on these 
+costmaps to make decisions about safe paths.
+</p>
+
+<p>
+The Nav2 stack also uses behavior trees to manage the overall navigation process. This 
+includes handling situations where the robot gets stuck or cannot reach a goal. Recovery 
+behaviors such as re-planning or rotating in place help improve robustness in real-world 
+conditions.
+</p>
+
+<p>
+In practice, planning and obstacle avoidance involve several trade-offs. Faster algorithms 
+may respond quickly but produce less optimal paths, while more complex methods can generate 
+better trajectories at the cost of higher computation. Choosing the right approach depends 
+on the specific application, such as indoor robots, autonomous vehicles, or delivery systems.
+</p>
+
+<p>
+Overall, ROS 2 provides a flexible and modular framework for planning and obstacle avoidance. 
+By combining global planning, local control, and real-time sensor feedback, it enables robots 
+to navigate safely and efficiently in both static and dynamic environments.
+</p>
+
+
+<h2>6.Performance Considerations in ROS 2</h2>
 
 <p>
 While ROS 2 introduces significant improvements in scalability, reliability, and real-time 
@@ -273,7 +349,7 @@ achieve optimal system performance.
 </p>
 
 
-<h2>6.Challenges of ROS 2</h2>
+<h2>7.Challenges of ROS 2</h2>
 
 <p>
 While ROS 2 brings many improvements over ROS 1, it also introduces some challenges 
@@ -316,7 +392,7 @@ Despite these challenges, ROS 2 is actively evolving and is considered the futur
 of robotics middleware.
 </p>
 
-<h2>7.References</h2>
+<h2>8.References</h2>
 
 <p>
 The content in this wiki is based on the following research papers:
