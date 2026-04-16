@@ -242,3 +242,28 @@ that developers should be aware of:
 Despite these challenges, ROS 2 is actively evolving and is considered the future 
 of robotics middleware.
 </p>
+
+<h2>6.References</h2>
+
+<p>
+The content in this wiki is based on the following research papers:
+</p>
+
+<ul>
+    <li>
+        <strong>The Evolution of Robot Operating Systems: A Review of ROS 2</strong><br>
+        Available at: 
+        <a href="https://www.researchgate.net/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2" target="_blank">
+            View on ResearchGate
+        </a><br>
+        Direct PDF: 
+        <a href="https://www.researchgate.net/profile/Kowsik-k/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2/links/684aa0c143aad60b4c168db7/The-Evolution-of-Robot-Operating-Systems-A-Review-of-ROS-2.pdf" target="_blank">
+            Download PDF
+        </a>
+    </li>
+</ul>
+
+<p>
+This paper provides a comprehensive review of ROS 2, covering its architecture, DDS-based 
+communication, real-time capabilities, security, and comparison with ROS 1. :contentReference[oaicite:0]{index=0}
+</p>
