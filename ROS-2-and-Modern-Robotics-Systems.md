@@ -13,7 +13,7 @@ Key aspects of ROS 2 include:
 <ul>
     <li>
         <strong>Decentralized Architecture:</strong> Unlike ROS 1, ROS 2 removes the need for a central master, 
-        allowing nodes to communicate directly using DDS.
+        allowing nodes to communicate directly using DDS(Data Distribution Service).
     </li>
     <li>
         <strong>Real-Time Capability:</strong> Supports real-time execution, making it suitable for time-critical 
