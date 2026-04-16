@@ -209,5 +209,5 @@ Factor graph combines all these into one consistent solution
 
 
 # Refrences
-## Mathswork
-* [What Is SLAM (Simultaneous Localization and Mapping)?](https://www.mathworks.com/discovery/slam.html)
+## What Is SLAM (Simultaneous Localization and Mapping)?
+* [Mathswork](https://www.mathworks.com/discovery/slam.html)
