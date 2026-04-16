@@ -181,7 +181,6 @@ that developers should be aware of:
        <strong>Data Conversion Overhead:</strong> ROS 2 requires message conversion 
        between ROS and DDS layers, which increases latency and processing time.
     </li>
-
     <li>
        <strong>Large Data Handling:</strong> Performance may degrade for large messages 
        due to packet fragmentation and DDS processing overhead.
