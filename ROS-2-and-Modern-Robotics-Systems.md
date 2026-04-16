@@ -153,7 +153,81 @@ While DDS provides powerful features like QoS and real-time communication,
 it also introduces additional overhead due to data serialization and middleware processing.
 </p>
 
-<h2>4.Performance Considerations in ROS 2</h2>
+<h2>4.ROS 2 Navigation Pipeline</h2>
+
+<p>
+Autonomous navigation in ROS 2 is achieved by combining multiple subsystems such as mapping, 
+localization, path planning, and control. Instead of treating these as separate problems, ROS 2 
+integrates them into a unified pipeline where each component contributes to the robot’s ability 
+to move intelligently in an environment.
+</p>
+
+<p>
+At a high level, the navigation process follows a continuous flow: sensor data is used to build 
+or understand a map, the robot estimates its position, a path is planned to the goal, and control 
+commands are generated to move the robot safely. This pipeline allows robots to operate in both 
+known and unknown environments with minimal human intervention.
+</p>
+
+<pre>
+Sensors → SLAM → Localization → Planning → Control → Robot Motion
+</pre>
+
+<p>
+The process begins with sensor inputs such as LIDAR and odometry. These inputs are essential for 
+perception, allowing the robot to detect obstacles and track its movement. During the mapping phase, 
+packages like <em>slam_toolbox</em> are used to create an occupancy grid map of the environment. This 
+map acts as a reference for all future navigation tasks.
+</p>
+
+<p>
+Once a map is available, the robot needs to determine its position within it. This is handled by 
+localization algorithms such as AMCL (Adaptive Monte Carlo Localization), which uses a particle 
+filter to estimate the robot’s pose. Instead of relying on a single estimate, AMCL maintains a set 
+of possible positions (particles) and gradually converges to the most accurate one based on sensor data.
+</p>
+
+<p>
+After localization, the navigation system uses the Nav2 stack to plan and execute movement. The 
+planner generates a path from the current position to the goal, while the controller ensures that 
+the robot follows this path smoothly while avoiding obstacles. Nav2 also uses behavior trees to 
+handle decision-making, including recovery actions if the robot gets stuck or deviates from the path.
+</p>
+
+<p>
+One of the key strengths of this system is its modular design. Instead of running everything at once, 
+the pipeline is divided into different operating modes:
+</p>
+
+<ul>
+    <li><strong>Mapping Mode:</strong> Used to generate a map of the environment using SLAM.</li>
+    <li><strong>Localization Mode:</strong> Uses a pre-built map to estimate the robot’s position.</li>
+    <li><strong>Navigation Mode:</strong> Activates the full pipeline for autonomous movement.</li>
+</ul>
+
+<p>
+In practical applications, robots often need to navigate through multiple goals rather than a single 
+destination. This is achieved through waypoint-based navigation, where a sequence of target positions 
+is provided to the robot. A custom node can automate this process by sending goals one after another, 
+allowing the robot to perform tasks such as deliveries, patrol routes, or pick-and-place operations 
+without manual input.
+</p>
+
+<p>
+Another important aspect of this system is its portability. Since each component is modular and loosely 
+coupled, the same navigation pipeline can be reused across different robot platforms with only minor 
+changes. This makes ROS 2 particularly useful for research, prototyping, and real-world deployment.
+</p>
+
+<p>
+Overall, the ROS 2 navigation pipeline provides a structured and flexible approach to building 
+autonomous systems. By combining SLAM, localization, and the Nav2 stack, it enables robots to operate 
+reliably in complex environments while maintaining scalability and reusability.
+</p>
+
+<p><em>Source: Implementing an Autonomous Navigation Stack in ROS2</em> :contentReference[oaicite:0]{index=0}</p>
+
+<h2>5.Performance Considerations in ROS 2</h2>
 
 <p>
 While ROS 2 introduces significant improvements in scalability, reliability, and real-time 
@@ -200,7 +274,7 @@ achieve optimal system performance.
 </p>
 
 
-<h2>5.Challenges of ROS 2</h2>
+<h2>6.Challenges of ROS 2</h2>
 
 <p>
 While ROS 2 brings many improvements over ROS 1, it also introduces some challenges 
@@ -243,7 +317,7 @@ Despite these challenges, ROS 2 is actively evolving and is considered the futur
 of robotics middleware.
 </p>
 
-<h2>6.References</h2>
+<h2>7.References</h2>
 
 <p>
 The content in this wiki is based on the following research papers:
