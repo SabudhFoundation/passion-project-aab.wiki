@@ -9,3 +9,8 @@ Consider a home robot vacuum. Without SLAM, it will just move randomly within a 
 Broadly speaking, there are two types of technology components used to achieve SLAM. 
 * The first type is sensor signal processing, including the front-end processing, which is largely dependent on the sensors used.
 * The second type is pose-graph optimization, including the back-end processing, which is sensor-agnostic.
+
+# Types of SLAM Methods
+* **Visual SLAM**
+* **Lidar SLAM**
+* **Multi-sensor SLAM**
