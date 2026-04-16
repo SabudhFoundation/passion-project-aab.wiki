@@ -46,11 +46,10 @@ How it works:
 * Track movement
 ### Example Algorithms:
 PTAM,
-ORB-SLAM
+ORB
 
-
-## Dense Methods
-### Use entire image (all pixels)
+###  Dense Methods
+Use entire image (all pixels)
 
 How it works:
 * Compare brightness/intensity of all pixels
@@ -61,7 +60,7 @@ LSD-SLAM,
 DSO,
 SVO
 
-## Sparse vs Dense SLAM (Quick Comparison)
+### Sparse vs Dense SLAM (Quick Comparison)
 
 | Feature       | Sparse SLAM | Dense SLAM |
 |--------------|------------|------------|
