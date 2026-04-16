@@ -256,14 +256,22 @@ The content in this wiki is based on the following research papers:
         <a href="https://www.researchgate.net/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2" target="_blank">
             View on ResearchGate
         </a><br>
-        Direct PDF: 
-        <a href="https://www.researchgate.net/profile/Kowsik-k/publication/392620565_The_Evolution_of_Robot_Operating_Systems_A_Review_of_ROS_2/links/684aa0c143aad60b4c168db7/The-Evolution-of-Robot-Operating-Systems-A-Review-of-ROS-2.pdf" target="_blank">
-            Download PDF
+    </li>
+
+    <br>
+
+    <li>
+        <strong>Exploring the Performance of ROS2</strong><br>
+        Published in: ACM International Conference on Embedded Software (EMSOFT 2016)<br>
+        DOI Link: 
+        <a href="https://dl.acm.org/doi/10.1145/2968478.2968502" target="_blank">
+            https://dl.acm.org/doi/10.1145/2968478.2968502
         </a>
     </li>
 </ul>
 
 <p>
-This paper provides a comprehensive review of ROS 2, covering its architecture, DDS-based 
-communication, real-time capabilities, security, and comparison with ROS 1. :contentReference[oaicite:0]{index=0}
+The first paper provides a conceptual overview of ROS 2, while the second paper focuses on 
+performance evaluation, including latency, throughput, DDS overhead, and real-time behavior 
+of ROS 2 systems.
 </p>
