@@ -1,4 +1,4 @@
-<h2>Introduction and Overview</h2>
+<h2>1.Introduction and Overview</h2>
 
 <p>
 The <strong>Robot Operating System 2 (ROS 2)</strong> is an advanced, open-source robotics middleware 
@@ -31,4 +31,74 @@ large-scale robotic applications.
 <p>
 Overall, ROS 2 represents a significant evolution in robotics middleware, enabling developers to build 
 more robust, scalable, and secure robotic systems for both research and industrial use.
+</p>
+
+<h2>2.Comparative Analysis</h2>
+
+<p>
+Before diving deeper into ROS 2, it's helpful to understand how it differs from ROS 1. 
+ROS 2 was not just an upgrade—it was built to fix several limitations of ROS 1, especially 
+for real-world and large-scale robotic systems.
+</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Aspect</th>
+            <th>ROS 1</th>
+            <th>ROS 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Architecture</strong></td>
+            <td>Relies on a central ROS Master (single point of failure)</td>
+            <td>Fully decentralized with no central master</td>
+        </tr>
+        <tr>
+            <td><strong>Communication</strong></td>
+            <td>Uses TCPROS/UDPROS for messaging</td>
+            <td>Uses DDS for faster and more reliable communication</td>
+        </tr>
+        <tr>
+            <td><strong>Scalability</strong></td>
+            <td>Works well for single robots, struggles with multiple robots</td>
+            <td>Designed for multi-robot and distributed systems</td>
+        </tr>
+        <tr>
+            <td><strong>Real-Time Support</strong></td>
+            <td>No proper real-time capabilities</td>
+            <td>Supports real-time systems with QoS and RTOS</td>
+        </tr>
+        <tr>
+            <td><strong>Security</strong></td>
+            <td>Almost no built-in security</td>
+            <td>Includes encryption, authentication, and access control</td>
+        </tr>
+        <tr>
+            <td><strong>Reliability</strong></td>
+            <td>If the master node fails, the whole system can crash</td>
+            <td>No single failure point; system keeps running even if one node fails</td>
+        </tr>
+        <tr>
+            <td><strong>Performance</strong></td>
+            <td>Good for research but not ideal for heavy or critical applications</td>
+            <td>Better performance with multi-threading and optimized communication</td>
+        </tr>
+        <tr>
+            <td><strong>Embedded Support</strong></td>
+            <td>Limited support for small devices</td>
+            <td>Works well with embedded systems (micro-ROS)</td>
+        </tr>
+        <tr>
+            <td><strong>Ease of Use</strong></td>
+            <td>Easier to learn and widely documented</td>
+            <td>More complex due to DDS and new concepts</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>
+In short, ROS 1 is great for learning and research, while ROS 2 is built for real-world 
+applications where reliability, scalability, and performance actually matter.
 </p>
