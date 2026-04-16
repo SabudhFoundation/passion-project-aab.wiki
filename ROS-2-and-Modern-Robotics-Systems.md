@@ -1,37 +1,41 @@
 <h2>1.Introduction and Overview</h2>
 
 <p>
-The <strong>Robot Operating System 2 (ROS 2)</strong> is an advanced, open-source robotics middleware 
-framework developed as the successor to ROS 1. It was designed to address the growing demands of 
-modern robotic systems, including the need for real-time performance, improved security, scalability, 
-and support for distributed and multi-robot environments.
+<strong>ROS 2 (Robot Operating System 2)</strong> is the next-generation robotics middleware 
+designed to build reliable, scalable, and production-ready robotic systems. It improves upon 
+ROS 1 by introducing a more robust and flexible architecture suited for real-world applications.
 </p>
 
 <p>
-As robotics applications expanded beyond research laboratories into real-world domains such as 
-industrial automation, autonomous vehicles, healthcare, and aerospace, the limitations of ROS 1 
-became increasingly evident. These limitations included a centralized architecture, lack of real-time 
-capabilities, weak security mechanisms, and challenges in scaling systems across multiple robots.
+Key aspects of ROS 2 include:
 </p>
 
-<p>
-ROS 2 introduces a fundamentally redesigned architecture that replaces the centralized communication 
-model of ROS 1 with a decentralized, peer-to-peer system based on the 
-<em>Data Distribution Service (DDS)</em>. This allows nodes to communicate directly with each other, 
-improving reliability, fault tolerance, and system flexibility.
-</p>
+<ul>
+    <li>
+        <strong>Decentralized Architecture:</strong> Unlike ROS 1, ROS 2 removes the need for a central master, 
+        allowing nodes to communicate directly using DDS.
+    </li>
+    <li>
+        <strong>Real-Time Capability:</strong> Supports real-time execution, making it suitable for time-critical 
+        applications like autonomous vehicles and robotics control systems.
+    </li>
+    <li>
+        <strong>Improved Security:</strong> Provides built-in features such as authentication, encryption, 
+        and access control for secure communication.
+    </li>
+    <li>
+        <strong>Scalability:</strong> Designed to handle multi-robot and distributed systems efficiently.
+    </li>
+    <li>
+        <strong>Cross-Platform Support:</strong> Works on Linux, Windows, and embedded systems, including microcontrollers.
+    </li>
+</ul>
 
 <p>
-In addition to its architectural improvements, ROS 2 provides built-in support for real-time execution, 
-enhanced security features such as authentication and encryption, and compatibility with embedded 
-systems and microcontrollers. These capabilities make ROS 2 suitable for mission-critical and 
-large-scale robotic applications.
+Overall, ROS 2 serves as a modern robotics framework that enables developers to build advanced 
+systems that are not only functional but also reliable and ready for real-world deployment.
 </p>
 
-<p>
-Overall, ROS 2 represents a significant evolution in robotics middleware, enabling developers to build 
-more robust, scalable, and secure robotic systems for both research and industrial use.
-</p>
 
 <h2>2.Comparative Analysis</h2>
 
