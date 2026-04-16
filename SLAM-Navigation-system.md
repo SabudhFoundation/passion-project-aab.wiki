@@ -138,6 +138,71 @@ To improve accuracy, LiDAR is combined with:
 **This is called sensor fusion**
 
 
+## Multi-Sensor SLAM
+
+Multi-sensor SLAM is a type of SLAM algorithm that utilizes a variety of sensors—including cameras, IMUs (Inertial Measurement Units), GPS, lidar, radar, and others—to enhance the precision and robustness of SLAM algorithms. By using the complementary strengths of different sensors and mitigating their individual limitations, multi-sensor SLAM can achieve superior performance.
+
+**Core Idea: Sensor Fusion**
+
+This concept is called:
+
+Sensor Fusion
+
+**It means:**
+
+* Merge data from different sensors
+* Get a more reliable estimate
+
+### How Multi-Sensor SLAM Works
+* Each sensor gives data
+* Convert data into a common format (pose, constraints)
+* Combine all data
+* Optimize to get best estimate
+
+### Factor Graph
+
+This is the core framework used in modern SLAM.
 
 
+**Intuition of Factor Graph**
 
+Think of it like a network:
+
+* Nodes (variables) → robot poses (position/orientation)
+* Edges (factors) → constraints from sensors
+Example:
+* IMU → says “you moved forward”
+* Camera → says “you see same object”
+* GPS → says “you are here globally”
+
+Factor graph combines all these into one consistent solution
+## Single Sensor vs Multi-Sensor
+
+| Feature     | Single Sensor | Multi-Sensor |
+|------------|--------------|--------------|
+| Accuracy   | Lower        | Higher       |
+| Robustness | Low          | High         |
+| Cost       | Low          | High         |
+| Complexity | Simple       | Complex      |
+
+# Final Comparison
+## Visual SLAM vs LiDAR SLAM vs Multi-Sensor SLAM
+
+| Feature | Visual SLAM | LiDAR SLAM | Multi-Sensor SLAM |
+|--------|-------------|------------|-------------------|
+| Sensors Used | Cameras (Monocular, Stereo, RGB-D) | LiDAR (2D/3D laser scanners) | Combination (Camera + LiDAR + IMU + GPS, etc.) |
+| Data Type | Images (RGB, intensity) | Point clouds (x, y, z) | Mixed (images + point clouds + motion data) |
+| Depth Estimation | Difficult (especially monocular) | Direct and accurate | Highly accurate (fusion-based) |
+| Accuracy | Moderate | High | Very High |
+| Robustness | Sensitive to lighting & motion blur | Works in all lighting but struggles with reflective surfaces | Highly robust (handles multiple failure cases) |
+| Computation | Moderate to High | High | Very High |
+| Cost | Low (cheap cameras) | High (expensive LiDAR sensors) | Very High |
+| Map Type | Sparse/Dense visual maps | 2D/3D point cloud maps | Hybrid maps (visual + geometric) |
+| Speed | Fast (sparse), slower (dense) | Moderate | Slower (due to fusion) |
+| Environment Suitability | Good in textured environments | Works well in most environments | Works in almost all environments |
+| Failure Cases | Low light, textureless areas | Glass, water, reflective surfaces | Few (compensated by other sensors) |
+| Algorithms | ORB-SLAM, PTAM, DSO, LSD-SLAM | ICP, NDT, LOAM, FGR | Factor Graph, Visual-Inertial SLAM |
+| Sensor Fusion | Not used (single sensor) | Limited | Core concept |
+| Applications | AR/VR, mobile robots | Autonomous driving, drones | Self-driving cars, advanced robotics |
+| Complexity | Medium | High | Very High |
+| Power Consumption | Low | Medium to High | High |
