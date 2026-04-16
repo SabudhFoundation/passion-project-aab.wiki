@@ -167,30 +167,25 @@ important when building efficient robotic systems.
         data to be converted between ROS 2 and DDS layers. This additional processing can 
         introduce latency, especially in high-frequency systems.
     </li>
-
     <li>
         <strong>Impact of Data Size:</strong> Performance varies with message size. Smaller 
         messages generally have predictable latency, while larger messages may cause delays 
         due to packet fragmentation and increased processing.
     </li>
-
     <li>
         <strong>Quality of Service (QoS):</strong> QoS settings such as reliability, durability, 
         and history directly affect performance. Higher reliability improves data delivery but 
         may increase latency and resource usage.
     </li>
-
     <li>
         <strong>DDS Implementation:</strong> Different DDS vendors (such as Fast DDS, OpenSplice, 
         and Connext) can show different performance characteristics in terms of latency, throughput, 
         and resource consumption.
     </li>
-
     <li>
         <strong>System Resources:</strong> ROS 2 may consume more CPU, memory, and threads compared 
         to ROS 1 due to its middleware abstraction and advanced features.
     </li>
-
     <li>
         <strong>Network Conditions:</strong> In distributed systems, performance is influenced by 
         network bandwidth and latency, especially when handling large data streams such as images 
