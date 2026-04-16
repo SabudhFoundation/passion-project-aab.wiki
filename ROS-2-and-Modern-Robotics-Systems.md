@@ -153,7 +153,7 @@ While DDS provides powerful features like QoS and real-time communication,
 it also introduces additional overhead due to data serialization and middleware processing.
 </p>
 
-<h2>Performance Considerations in ROS 2</h2>
+<h2>4.Performance Considerations in ROS 2</h2>
 
 <p>
 While ROS 2 introduces significant improvements in scalability, reliability, and real-time 
@@ -200,7 +200,7 @@ achieve optimal system performance.
 </p>
 
 
-<h2>4.Challenges of ROS 2</h2>
+<h2>5.Challenges of ROS 2</h2>
 
 <p>
 While ROS 2 brings many improvements over ROS 1, it also introduces some challenges 
