@@ -32,5 +32,3 @@ large-scale robotic applications.
 Overall, ROS 2 represents a significant evolution in robotics middleware, enabling developers to build 
 more robust, scalable, and secure robotic systems for both research and industrial use.
 </p>
-
-<p><em>Source: The Evolution of Robot Operating Systems: A Review of ROS 2</em> :contentReference[oaicite:0]{index=0}</p>
