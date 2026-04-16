@@ -69,3 +69,75 @@ SVO
 | Map detail   | Low        | High       |
 | Computation  | Low        | High       |
 
+## Lidar SLAM
+Light detection and ranging (lidar) is a method that primarily uses a laser sensor (or distance sensor).
+
+Compared to cameras, ToF, and other sensors, lasers are significantly more precise and are used for applications with high-speed moving vehicles such as self-driving cars and drones. The output values from laser sensors are generally 2D (x, y) or 3D (x, y, z) point cloud data. The laser sensor point cloud provides high-precision distance measurements and works effectively for map construction with SLAM algorithms
+
+### How LiDAR Works
+* LiDAR emits laser pulses
+* Measures time taken to return
+* Converts it into distance
+
+This is based on the principle of Time of Flight
+
+**Movement is estimated by aligning two point cloud called Registration**
+
+### Key Registration Algorithms
+**1. ICP (Iterative Closest Point)**
+
+
+
+* Matches closest points between two scans
+* Iteratively refines alignment
+
+Idea:
+
+“Move one cloud until it best fits the other”
+
+**2. NDT (Normal Distributions Transform)**
+
+
+
+* Represents space as probability distributions
+* Matches clouds more smoothly
+
+Better for:
+
+Noisy data
+Faster convergence
+
+**Map Representation**
+
+After building the map, it’s stored as:
+
+1. Grid Map
+* Environment divided into cells
+* Each cell = occupied/free
+2. Voxel Map
+* 3D version of grid
+* Small cubes in space
+
+### Challenges in LiDAR SLAM
+
+Even though LiDAR is accurate, it has issues:
+
+* Noise in data
+* Dynamic objects (cars, people)
+* Drift over time
+* No global reference
+
+### Sensor Fusion 
+
+To improve accuracy, LiDAR is combined with:
+
+* Wheel Odometry → movement from wheels
+* GNSS → global position
+* IMU → orientation + acceleration
+
+**This is called sensor fusion**
+
+
+
+
+
