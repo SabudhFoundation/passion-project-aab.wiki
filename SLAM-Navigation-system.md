@@ -34,29 +34,7 @@ Different camera setups give different capabilities:
 * RGB-D cameras → give color + depth directly
 * Fisheye / spherical → wide field of view
 
-## Problem with Monocular SLAM
 
-With 1 camera, you only see a flat image.
-
-### Problem:
-You don’t know how far objects are (depth ambiguity)
-
-Example:
-
-A small object nearby vs a big object far away → look the same
-
-## Solutions for Depth in Monocular SLAM
-### Use known objects
-* AR markers
-* Checkerboards
-* → Known size → helps calculate depth
-### Use motion (Structure from Motion)
-* Move camera → observe changes → estimate 3D
-### Fuse with IMU
-* IMU gives:
-* acceleration
-* orientation
-* → Helps estimate motion + scale
 ## Two Main Types of vSLAM Algorithms
 ### Sparse Methods
 
@@ -91,3 +69,4 @@ SVO
 | Speed        | Fast       | Slow       |
 | Map detail   | Low        | High       |
 | Computation  | Low        | High       |
+
