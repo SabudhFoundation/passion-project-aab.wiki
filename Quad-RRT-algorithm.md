@@ -8,3 +8,17 @@ It is an extension of the traditional Rapidly-exploring Random Tree (RRT) and Bi
 The algorithm is specifically designed to work with **GPU-based parallel processing**, allowing it to compute paths much faster, especially in large-scale maps with many obstacles.
 
 Due to its ability to explore multiple regions at once and leverage parallel computation, Quad-RRT is well-suited for real-time applications such as autonomous navigation, drones, and robotics in dynamic environments.
+
+Problem Statement
+================
+
+In robotics, path planning involves finding a valid path from a start point (q₀)
+to a goal point (q_goal) while avoiding obstacles.
+
+Challenges include:
+
+- Large-scale environments
+- Dense obstacle regions
+- Need for real-time computation
+
+The objective is to compute a path that is fast, safe, and feasible for the robot to follow.
