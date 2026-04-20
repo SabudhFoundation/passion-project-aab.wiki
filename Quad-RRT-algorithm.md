@@ -1,4 +1,4 @@
-Quad-RRT
+1.Introduction
 ========
 
 Quad-RRT (Quad Rapidly-exploring Random Tree) is an advanced path planning algorithm used in robotics to find a collision-free path between a start point and a goal point in large and complex environments.
@@ -9,7 +9,7 @@ The algorithm is specifically designed to work with **GPU-based parallel process
 
 Due to its ability to explore multiple regions at once and leverage parallel computation, Quad-RRT is well-suited for real-time applications such as autonomous navigation, drones, and robotics in dynamic environments.
 
-Problem Statement
+2.Problem Statement
 ================
 
 In robotics, path planning involves finding a valid path from a start point (q₀)
@@ -23,7 +23,7 @@ Challenges include:
 
 The objective is to compute a path that is fast, safe, and feasible for the robot to follow.
 
-Background
+3.Background
 ==========
 
 RRT (Rapidly-exploring Random Tree)
