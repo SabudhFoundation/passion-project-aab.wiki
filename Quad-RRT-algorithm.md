@@ -45,7 +45,7 @@ Limitations
 - Inefficient in obstacle-dense regions
 - Limited exploration capability
 
-Quad-RRT Overview
+4.Quad-RRT Overview
 =================
 
 Quad-RRT extends the idea of Bidirectional RRT by introducing four trees instead of two.
