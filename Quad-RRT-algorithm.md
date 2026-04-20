@@ -44,3 +44,16 @@ Limitations
 - Slow in large environments
 - Inefficient in obstacle-dense regions
 - Limited exploration capability
+
+Quad-RRT Overview
+=================
+
+Quad-RRT extends the idea of Bidirectional RRT by introducing four trees instead of two.
+
+Key ideas:
+
+- Divide the map into four regions
+- Grow four trees simultaneously
+- Use GPU parallelism for faster execution
+
+This improves exploration and increases the probability of quickly finding a valid path.
