@@ -22,3 +22,25 @@ Challenges include:
 - Need for real-time computation
 
 The objective is to compute a path that is fast, safe, and feasible for the robot to follow.
+
+Background
+==========
+
+RRT (Rapidly-exploring Random Tree)
+-----------------------------------
+
+RRT is a sampling-based algorithm that builds a tree from the start point by randomly
+exploring the space.
+
+Bidirectional RRT (B-RRT)
+-------------------------
+
+B-RRT improves RRT by growing two trees:
+one from the start and one from the goal, attempting to connect them.
+
+Limitations
+-----------
+
+- Slow in large environments
+- Inefficient in obstacle-dense regions
+- Limited exploration capability
