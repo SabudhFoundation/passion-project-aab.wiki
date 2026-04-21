@@ -74,3 +74,19 @@ This improves exploration and increases the probability of quickly finding a val
         check connections between trees
         if connected:
             return path
+
+# Quad-RRT Main Algorithm
+procedure QUAD-RRT
+    Initialize trees:
+        T_A, T_D from q0
+        T_B, T_C from q_goal
+
+    while not reached:
+        Grow all 4 trees in parallel
+        
+        if match(T_A, T_B) return success
+        if match(T_A, T_C) return success
+        if match(T_D, T_B) return success
+        if match(T_D, T_C) return success
+
+    return failure
