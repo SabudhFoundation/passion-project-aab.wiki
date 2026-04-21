@@ -75,7 +75,7 @@ This improves exploration and increases the probability of quickly finding a val
         if connected:
             return path
 
-# Quad-RRT Main Algorithm
+# 6.Quad-RRT Main Algorithm
 procedure QUAD-RRT
     Initialize trees:
         T_A, T_D from q0
