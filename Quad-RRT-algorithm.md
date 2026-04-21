@@ -90,3 +90,14 @@ procedure QUAD-RRT
         if match(T_D, T_C) return success
 
     return failure
+
+# 7.Comparison b/w RRT,B-RRT and Quad-RRT
+## Algorithm Comparison
+
+| Feature            | RRT  | B-RRT   | Quad-RRT      |
+|--------------------|------|---------|---------------|
+| Trees Used         | 1    | 2       | 4             |
+| Speed              | Slow | Medium  | Fast          |
+| Parallelism        | NO   | Limited |  GPU-based  |
+| Scalability        | Poor | Moderate| Excellent     |
+| Best for Large Maps| NO   | NO      |     YES        |
