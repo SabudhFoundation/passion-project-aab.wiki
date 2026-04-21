@@ -148,6 +148,25 @@ Sensors → SLAM → Occupancy Grid → Quad-RRT → Path → Robot Movement
         ┌────────────────────┐
         │ Robot Controller    │
         └────────────────────┘
-# 10.References
+
+10.Advantages and Disadvantages
+===========================
+
+Advantages
+----------
+
+- Fast convergence
+- Efficient exploration
+- Uses parallel processing
+- Suitable for large environments
+
+Disadvantages
+-------------
+
+- Requires GPU hardware
+- More complex implementation
+- Higher energy consumption
+
+# 11.References
 ### Quad-RRT: A real-time GPU-based global path planner in large-scale real environments
 * [Research Papaer](https://www.sciencedirect.com/science/article/pii/S0957417418300411)
