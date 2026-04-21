@@ -119,3 +119,32 @@ Sensors → SLAM → Occupancy Grid → Quad-RRT → Path → Robot Movement
 * SLAM → builds the map (unknown, free, occupied)
 * Quad-RRT → finds path on that map
 * Robot → follows the path
+
+# 10.Final Architecture
+            ┌────────────┐
+            │   Sensors   │
+            └─────┬──────┘
+                  ↓
+            ┌────────────┐
+            │    SLAM     │
+            │ Occupancy   │
+            │    Grid     │
+            └─────┬──────┘
+                  ↓
+        ┌────────────────────┐
+        │  Preprocessing      │
+        │ (Unknown → Obstacle)│
+        └─────┬──────────────┘
+              ↓
+        ┌────────────────────┐
+        │    Quad-RRT         │
+        │ (4 Parallel Trees)  │
+        └─────┬──────────────┘
+              ↓
+        ┌────────────────────┐
+        │    Path Output      │
+        └─────┬──────────────┘
+              ↓
+        ┌────────────────────┐
+        │ Robot Controller    │
+        └────────────────────┘
