@@ -57,3 +57,20 @@ Key ideas:
 - Use GPU parallelism for faster execution
 
 This improves exploration and increases the probability of quickly finding a valid path.
+
+5.Pseudocode
+==========
+
+::
+
+    Initialize four trees (TA, TB, TC, TD)
+
+    while path not found:
+        for each tree:
+            sample random point
+            find nearest node
+            extend tree toward sample
+
+        check connections between trees
+        if connected:
+            return path
