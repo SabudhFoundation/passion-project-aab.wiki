@@ -148,5 +148,6 @@ Sensors → SLAM → Occupancy Grid → Quad-RRT → Path → Robot Movement
         ┌────────────────────┐
         │ Robot Controller    │
         └────────────────────┘
-# 11.References
-[Quad-RRT: A real-time GPU-based global path planner in large-scale real environments](https://www.sciencedirect.com/science/article/pii/S0957417418300411)
+# 10.References
+### Quad-RRT: A real-time GPU-based global path planner in large-scale real environments
+* [Research Papaer](https://www.sciencedirect.com/science/article/pii/S0957417418300411)
