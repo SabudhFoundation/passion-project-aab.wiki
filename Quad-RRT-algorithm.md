@@ -101,3 +101,11 @@ procedure QUAD-RRT
 | Parallelism        | NO   | Limited |  GPU-based  |
 | Scalability        | Poor | Moderate| Excellent     |
 | Best for Large Maps| NO   | NO      |     YES        |
+
+# 8.Working Visualization
+
+## Steps:
+* Divide map into 4 regions
+* Grow 4 trees simultaneously
+* Try connecting trees
+* Stop when path found
