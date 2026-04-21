@@ -109,3 +109,13 @@ procedure QUAD-RRT
 * Grow 4 trees simultaneously
 * Try connecting trees
 * Stop when path found
+
+# 9.Connecting Quad-RRT with SLAM Grid
+## pipeline becomes:
+Sensors → SLAM → Occupancy Grid → Quad-RRT → Path → Robot Movement
+
+
+**What each part does:**
+* SLAM → builds the map (unknown, free, occupied)
+* Quad-RRT → finds path on that map
+* Robot → follows the path
