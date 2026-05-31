@@ -345,3 +345,5 @@ HMA-RRT* combines:
 
 
 # Refrences:
+### HMA-RRT*: A hybrid multi-strategy adaptive RRT* algorithm for complex environments
+[Research Paper](https://link.springer.com/article/10.1007/s44443-025-00393-9?utm_source=chatgpt.com)
