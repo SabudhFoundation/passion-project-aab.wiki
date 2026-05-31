@@ -164,3 +164,98 @@ This makes movement smoother and more realistic.
 * Reduced oscillation near walls
 * Better motion feasibility
 
+# Hierarchical Lateral Retreat Mechanism
+
+This is one of the most important improvements.
+
+**Problem**
+
+In narrow passages or cluttered maps:
+
+**RRT* often:**
+
+* gets trapped
+* repeatedly expands in blocked areas
+* wastes iterations
+* Proposed Solution
+
+**When expansion stagnates:**
+
+* The algorithm performs a controlled retreat and searches alternative directions.
+
+**Instead of:**
+
+* continuously failing
+
+It:
+
+* backs off intelligently
+* tries side regions
+* searches for another feasible corridor
+* Simple Explanation
+
+Like a human:
+
+“If a road is blocked, step back and try another nearby path.”
+
+**Benefits**
+* Better escape capability
+* Handles narrow channels better
+* Prevents repeated failed expansions
+* Improves robustness
+
+
+# Improved NSGA-II Optimization + B-Spline Smoothing
+
+**After path generation:**
+
+**The paper applies:**
+
+* multi-objective optimization
+* curve smoothing
+
+## NSGA-II Optimization
+
+**NSGA-II is an optimization algorithm.**
+
+* It optimizes multiple goals simultaneously:
+
+## Path Optimization Objectives
+
+| Optimization Goal | Description | Benefit |
+|------------------|-------------|----------|
+| **Short Path** | Minimize the total path length between the start and goal positions. | Reduces travel time and energy consumption. |
+| **Smooth Path** | Reduce unnecessary turns and curvature along the trajectory. | Improves robot stability and motion efficiency. |
+| **Safe Path** | Maximize obstacle clearance while navigating. | Lowers collision probability and increases navigation reliability. |
+
+## B-Spline Interpolation
+
+Converts sharp polyline paths into smooth curves.
+
+**Result**
+
+Generated paths become:
+
+* smooth
+* continuous
+* realistic for robots
+* Major Experimental Results
+
+The paper compares HMA-RRT* with:
+
+* RRT*
+* Bi-RRT*
+* GB-RRT*
+* BAI-RRT*
+* Bi-APF-RRT*
+
+## Performance Results
+
+Algorithm | Avg Path Length | Avg Nodes | Avg Time
+-- | -- | -- | --
+RRT* | 163.42 | 272.5 | 1.70s
+Bi-RRT* | 171.86 | 195.0 | 1.22s
+GB-RRT* | 164.55 | 366.0 | 2.27s
+BAI-RRT* | 169.84 | 217.0 | 3.36s
+Bi-APF-RRT* | 162.75 | 260.5 | 3.85s
+HMA-RRT* | 158.31 | 101.0 | 0.89s
