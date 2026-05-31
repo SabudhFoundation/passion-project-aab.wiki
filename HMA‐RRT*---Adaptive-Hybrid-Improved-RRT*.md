@@ -63,3 +63,104 @@ Near walls and obstacles, the planner repeatedly changes direction.
 | Hierarchical Retreat Mechanism (HRM) | Detects stagnation and strategically backtracks when trapped. | Higher success rate in cluttered environments. |
 | NSGA-II Path Optimization | Multi-objective optimization of generated paths. | Shorter, safer, and smoother paths. |
 | B-Spline Smoothing | Smooths discrete waypoints into a continuous trajectory. | Better motion control and reduced robot oscillation. |
+
+
+# Dynamic Region-Based Sampling Strategy
+## Traditional RRT*
+
+Traditional RRT* samples random points everywhere in the map.
+
+This causes:
+
+* wasted computation
+* unnecessary branches
+* slow planning
+* Proposed Improvement
+
+The paper divides the environment into important regions and less useful regions.
+
+The algorithm gives:
+
+* higher sampling probability to useful areas
+* lower probability to useless areas
+
+This means the planner:
+
+* focuses toward the goal
+* avoids meaningless exploration
+* reduces redundant nodes
+
+Simple Explanation
+
+Instead of searching blindly everywhere:
+
+“The robot intelligently searches where a good path is more likely.”
+
+**Benefits**
+* Faster planning
+
+* Less useless exploration.
+
+* Better convergence
+
+* Path reaches the goal quicker.
+
+* Reduced node count
+
+* Smaller tree size.
+
+* Improved success in narrow areas
+
+* Sampling focuses near feasible corridors.
+
+# Improved APF-Based Extension Strategy
+
+# (APF = Artificial Potential Field)
+
+## Problem in Standard RRT*
+
+Traditional RRT* only grows toward random samples.
+
+This can create:
+
+* unsafe movement
+* zigzag paths
+* collision risk near obstacles
+* APF Improvement
+
+The paper combines:
+
+* attraction force toward goal
+* repulsion force from obstacles
+
+So expansion becomes more intelligent.
+
+**What Happens**
+
+The planner:
+
+* moves toward goal
+* keeps safe distance from obstacles
+* avoids unnecessary sharp turns
+* Additional Improvements
+
+The paper also introduces:
+
+**Adaptive step size**
+
+* Large steps in open spaces.
+* Small steps near obstacles.
+
+**Heading angle constraints**
+
+* Controls turning angle.
+
+This makes movement smoother and more realistic.
+
+**Benefits**
+* Better obstacle avoidance
+* Smoother path
+* Safer navigation
+* Reduced oscillation near walls
+* Better motion feasibility
+
