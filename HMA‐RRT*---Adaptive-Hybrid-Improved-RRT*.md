@@ -259,3 +259,89 @@ GB-RRT* | 164.55 | 366.0 | 2.27s
 BAI-RRT* | 169.84 | 217.0 | 3.36s
 Bi-APF-RRT* | 162.75 | 260.5 | 3.85s
 HMA-RRT* | 158.31 | 101.0 | 0.89s
+
+# Important Observations
+
+### The paper reports:
+
+62.9% reduction in exploration redundancy
+
+**Meaning:**
+
+* much fewer useless nodes
+* 47.6% reduction in computation time
+
+* Planning becomes significantly faster.
+
+* Smallest turning angle
+
+* Generated paths are smoother.
+
+* Better narrow passage performance
+
+* Algorithm successfully passes through constrained regions.
+
+
+# Why HMA-RRT* Is Better Than Quad RRT*
+
+
+Feature | Quad RRT* | HMA-RRT*
+-- | -- | --
+QuadTree acceleration | YES | Can also use
+Adaptive sampling | NO | YES
+APF obstacle guidance | NO | YES
+Adaptive step size | NO | YES
+Heading angle control | NO | YES
+Retreat mechanism | NO | YES
+Multi-objective optimization | NO | YES
+B-Spline smoothing | NO | YES
+
+# Why HMA-RRT* Is Better Than Informed RRT*
+
+
+### Informed RRT* mainly:
+
+restricts sampling to an ellipse after first path
+
+**This improves:**
+
+* convergence speed
+* optimization speed
+
+**BUT it still lacks:**
+
+* intelligent obstacle avoidance
+* adaptive movement
+* retreat strategies
+* path quality optimization
+
+## HMA-RRT* Adds Multiple Layers
+
+HMA-RRT* combines:
+
+* Intelligent sampling
+* Obstacle-aware steering
+* Adaptive movement
+* Recovery mechanism
+* Multi-objective optimization
+* Path smoothing
+
+**So it becomes much more robust.**
+
+
+# Implementation Pipeline
+
+* Quad RRT
+* ↓
+* Adaptive Step Size
+* ↓
+* APF Guided Quad RRT*
+* ↓
+* Dynamic Sampling
+* ↓
+* Heading Constraint
+* ↓
+* Full HMA-RRT*
+
+
+# Refrences:
