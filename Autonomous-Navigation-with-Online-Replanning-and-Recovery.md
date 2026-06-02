@@ -33,3 +33,37 @@ The local planner operates continuously while the robot is moving. It uses highe
 ### Plan Evaluator
 
 A safety module continuously checks whether any wheel is positioned in a non-traversable region. If an unsafe condition is detected, the robot halts execution and searches for safer wheel placements before continuing navigation. This mechanism improves robustness and reduces collision risks.
+
+### Role of Behavior Trees
+
+Behavior Trees serve as the decision-making backbone of the framework. They coordinate communication between planners, mapping modules, and recovery systems while ensuring reactive behavior.
+
+The Behavior Tree manages navigation execution, monitors robot status, detects failures, and triggers appropriate recovery actions. Compared to traditional finite-state machines, Behavior Trees provide better modularity, flexibility, and scalability, making them suitable for complex robotic systems operating in dynamic environments.
+
+### Recovery Mechanisms
+
+A major contribution of this work is the implementation of autonomous recovery behaviors that allow the robot to continue operating even when failures occur.
+
+When a wheel enters an unsafe area, the robot automatically searches for a valid contact point and adjusts its support polygon. If the local planner fails to find a valid path, the system generates a new global plan using updated environmental information. When the robot becomes stuck due to collisions or mapping errors, it reverses its previous action and attempts alternative routes. The framework also monitors balance during stepping actions and repositions the robot when stability constraints are violated. These recovery strategies significantly improve reliability and reduce the need for human assistance.
+
+### Experimental Evaluation
+
+The proposed framework was evaluated extensively in both simulation and real-world experiments.
+
+Simulation tests were performed across multiple randomly generated cluttered environments containing obstacles of varying sizes and arrangements. The robot successfully navigated through most scenarios while continuously updating plans and recovering from failures. Additional experiments demonstrated the system's ability to adapt when new obstacles suddenly appeared in its path.
+
+Real-world experiments were conducted using the CENTAURO robot in environments containing elevated platforms, bricks, and constrained navigation spaces. The robot successfully crossed obstacles, reshaped its support polygon when necessary, and safely executed stepping maneuvers while maintaining stability. The recovery behaviors proved effective in handling navigation failures and preventing major collisions.
+
+### Key Contributions
+
+This research makes several important contributions to autonomous robotic navigation:
+
+* Development of a hierarchical two-level online planning framework for wheeled-legged robots.
+* Integration of Behavior Trees for reactive navigation management.
+* Implementation of autonomous recovery mechanisms for handling failures.
+* Combination of global and local terrain mapping for improved environmental awareness.
+* Successful validation in both simulation and real-world environments using the CENTAURO robot.
+
+### Conclusion
+
+The paper demonstrates that combining online replanning, Behavior Tree-based decision making, and autonomous recovery behaviors significantly improves the autonomy, safety, and reliability of wheeled-legged robots. The framework enables robots to react to environmental changes, recover from execution failures, and navigate challenging terrains with minimal human intervention. These capabilities make the approach highly relevant for applications such as inspection, maintenance, disaster response, and search-and-rescue operations. Future work will focus on incorporating obstacle manipulation, handling dynamic obstacles, and extending validation to outdoor environments.
