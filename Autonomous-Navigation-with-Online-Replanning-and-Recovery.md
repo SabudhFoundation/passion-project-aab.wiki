@@ -67,3 +67,21 @@ This research makes several important contributions to autonomous robotic naviga
 ### Conclusion
 
 The paper demonstrates that combining online replanning, Behavior Tree-based decision making, and autonomous recovery behaviors significantly improves the autonomy, safety, and reliability of wheeled-legged robots. The framework enables robots to react to environmental changes, recover from execution failures, and navigate challenging terrains with minimal human intervention. These capabilities make the approach highly relevant for applications such as inspection, maintenance, disaster response, and search-and-rescue operations. Future work will focus on incorporating obstacle manipulation, handling dynamic obstacles, and extending validation to outdoor environments.
+
+## Source Information
+
+**Paper Title:** Autonomous Navigation with Online Replanning and Recovery Behaviors for Wheeled-Legged Robots using Behavior Trees
+
+**Authors:** Alessio De Luca, Luca Muratore, and Nikos G. Tsagarakis
+
+**Published In:** IEEE Robotics and Automation Letters (RA-L)
+
+**Publication Year:** 2023
+
+**Research Areas:** Autonomous Navigation, Motion Planning, Wheeled-Legged Robotics, Behavior Trees, Online Replanning, Field Robotics
+
+**Robot Platform Used:** CENTAURO Wheeled-Legged Robot
+
+### Citation
+
+De Luca, A., Muratore, L., & Tsagarakis, N. G. (2023). *Autonomous Navigation with Online Replanning and Recovery Behaviors for Wheeled-Legged Robots using Behavior Trees*. IEEE Robotics and Automation Letters. https://doi.org/10.1109/LRA.2023.3313052
